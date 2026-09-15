@@ -1,5 +1,8 @@
 {
     // ---------- Language ----------
+    "[html]": {
+        "editor.defaultFormatter": "vscode.html-language-features"
+    },
     "[javascript][javascriptreact][typescript][typescriptreact]": {
         // インデント幅を2にする
         "editor.tabSize": 2
@@ -122,6 +125,7 @@
             "tab.activeBackground": "#4d504e"
         },
         "editorCursor.foreground": "#fa9d1c",
+        "editor.lineHighlightBackground": "#90804937",
         "terminalCursor.foreground": "#9dc90d"
     },
     "workbench.secondarySideBar.showLabels": false,
@@ -515,6 +519,7 @@
         "datacatalog",
         "dataframe",
         "debugpy",
+        "devbox",
         "devcontainer",
         "devkit",
         "dotenv",
@@ -552,6 +557,7 @@
         "reflog",
         "samcli",
         "screencast",
+        "shellenv",
         "sonarlint",
         "statemachine",
         "stepfunctions",
