@@ -25,3 +25,9 @@ sourceDir = {{ .chezmoi.sourceDir | quote }}
 	profile = {{ $profile | quote }}
 	name = {{ $name | quote }}
 	email = {{ $email | quote }}
+
+[diff]
+	# .chezmoiscripts/run_*.sh は毎回走る run_ なので、apply 直後でも必ず diff に現れる。
+	# デフォルト設定だとファイルの中身まで表示されて他の差分が埋もれるため中身は非表示にする。
+	# 中身を読みたいとき: chezmoi diff --script-contents
+	scriptContents = false
