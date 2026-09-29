@@ -138,6 +138,7 @@
     "editor.cursorBlinking": "phase",
     "editor.smoothScrolling": true,
     "editor.stickyScroll.enabled": true,
+    "editor.renderWhitespace": "boundary",
     "editor.guides.bracketPairs": "active",
     "editor.codeActionsOnSave": {
         "source.organizeImports": "explicit"
