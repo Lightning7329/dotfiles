@@ -1,5 +1,6 @@
 # Dev Container ではリビルド間で永続化するために /commandhistory に履歴を保存する
-if [[ -d /commandhistory && -w /commandhistory ]]; then
+# 所有者に限るのは root のシェルが root の所有者で作ってしまうと /commandhistory　の所有者が書き込めなくなるため
+if [[ -O /commandhistory ]]; then
     HISTFILE=/commandhistory/.zsh_history
 else
     HISTFILE=~/.histfile
