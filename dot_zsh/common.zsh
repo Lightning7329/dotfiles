@@ -1,4 +1,9 @@
-HISTFILE=~/.histfile
+# Dev Container ではリビルド間で永続化するために /commandhistory に履歴を保存する
+if [[ -d /commandhistory && -w /commandhistory ]]; then
+    HISTFILE=/commandhistory/.zsh_history
+else
+    HISTFILE=~/.histfile
+fi
 HISTSIZE=10000
 SAVEHIST=100000
 setopt hist_ignore_dups     # 直前と同じコマンドを追加しない
